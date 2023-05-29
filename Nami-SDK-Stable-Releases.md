@@ -1,4 +1,4 @@
-# v3.0.10 (May 29, 2023)
+# v3.0.10 (To Be Released)
 
 ## Bug Fixes
 - Fixed crash in Apple bridge `NamiCustomerManager.registerAccountStateHandler`
