@@ -1,17 +1,26 @@
+# v3.0.9 (May 29, 2023)
+
+## Bug Fixes
+- Fixed crash in Apple bridge `NamiCustomerManager.registerAccountStateHandler`
+- Fixed console warnings related to `NativeEventEmitters`
+
+## Enhancements
+- Added TestNamiTV sample app utilizing `react-native-tvos` 
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.0.11 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3011-may-27-2023)
+- Android SDK v3.0.10 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3010-may-25-2023)
+
 # v3.0.9 (May 15, 2023)
 
-Update to React Native bridge to support native Apple & Android SDK release 3.0.9:
-
+## Updated Native SDK Dependencies
 - Apple SDK v3.0.9 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v309-may-10-2023)
 - Android SDK v3.0.9 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#309-may-10-2023)
 
 
 # v3.0.8 (May 11, 2023)
 
-Major update to React Native bridge to support Nami third-generation APIs and new and improve paywall template library.
-
-See release notes for underlying native SDK dependencies for details:
-
+## Updated Native SDK Dependencies
 - Apple SDK v3.0.8 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v308-may-8-2023)
 - Android SDK v3.0.8 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v308-april-11-2023)
 
