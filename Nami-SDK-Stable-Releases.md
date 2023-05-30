@@ -8,8 +8,8 @@
 - Added TestNamiTV sample app utilizing `react-native-tvos` 
 
 ## Updated Native SDK Dependencies
-- Apple SDK v3.0.11 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3011-may-27-2023)
-- Android SDK v3.0.10 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3010-may-25-2023)
+- Apple SDK v3.0.13 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3013-may-30-2023)
+- Android SDK v3.0.11 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3010-may-25-2023)
 
 # v3.0.9 (May 15, 2023)
 
