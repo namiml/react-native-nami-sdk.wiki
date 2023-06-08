@@ -1,4 +1,4 @@
-# v3.0.10 (May 30, 2023)
+# v3.0.11 (Jun 7, 2023)
 
 ## Updated Native SDK Dependencies
 - Apple SDK v3.0.14 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3014-may-31-2023)
