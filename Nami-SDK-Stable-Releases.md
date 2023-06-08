@@ -1,5 +1,11 @@
 # v3.0.10 (May 30, 2023)
 
+## Updated Native SDK Dependencies
+- Apple SDK v3.0.14 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3014-may-31-2023)
+- Android SDK v3.0.13 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3013-jun-7-2023)
+
+# v3.0.10 (May 30, 2023)
+
 ## Bug Fixes
 - Fixed crash in Apple bridge `NamiCustomerManager.registerAccountStateHandler`
 - Fixed console warnings related to `NativeEventEmitters`
