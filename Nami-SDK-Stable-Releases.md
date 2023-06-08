@@ -1,3 +1,8 @@
+# v3.0.12 (Jun 8, 2023)
+
+## Enhancements
+- Update Android side of SDK and TestNamiTV sample app to minSdkVersion 22
+
 # v3.0.11 (Jun 7, 2023)
 
 ## Updated Native SDK Dependencies
