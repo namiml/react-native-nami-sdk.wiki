@@ -1,3 +1,12 @@
+# v3.0.13 (Jun 13, 2023)
+
+## Enhancements
+- Support loading initial config file used by the SDK to bootstrap the first run
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.0.15 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3015-june-12-2023)
+- Android SDK v3.0.16 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3016-jun-13-2023)
+
 # v3.0.12 (Jun 8, 2023)
 
 ## Enhancements
