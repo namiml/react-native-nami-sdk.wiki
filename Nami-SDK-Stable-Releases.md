@@ -1,3 +1,11 @@
+# v3.0.14 (June 16, 2023)
+
+## Enhancements
+- Add support for passing `PaywallLaunchContext` into `NamiCampaignManager.launch`
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.0.16 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3016-june-16-2023)
+
 # v3.0.13 (Jun 13, 2023)
 
 ## Enhancements
