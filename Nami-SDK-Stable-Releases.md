@@ -1,4 +1,10 @@
-# v3.0.15 (June 27, 2023)
+# v3.0.16 (Jun 29, 2023)
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.0.19 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3019-jun-29-2023)
+- Android SDK v3.0.19 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3019-jun-29-2023)
+
+# v3.0.15 (Jun 27, 2023)
 
 ## New Feature
 - Support anonymous mode (advanced use case): `NamiCustomerManager.setAnonymousMode`, `NamiCustomerManager.inAnonymousMode`
@@ -13,7 +19,7 @@
 - Apple SDK v3.0.18 - [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3018-jun-27-2023)
 - Android SDK v3.0.18 - [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3018-jun-27-2023)
 
-# v3.0.14 (June 16, 2023)
+# v3.0.14 (Jun 16, 2023)
 
 ## Enhancements
 - Add support for passing `PaywallLaunchContext` into `NamiCampaignManager.launch`
