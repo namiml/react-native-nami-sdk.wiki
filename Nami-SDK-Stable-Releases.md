@@ -1,3 +1,15 @@
+# v3.0.18 (Jun 11, 2023)
+
+## New Feature
+- Support for deeplink campaigns
+
+## Bugfixes
+- Fixes crashing bug on Android side when `NamiCustomerManager.isLoggedIn` is called too early in the lifecycle
+
+## Internal Improvements via Updated Native SDK Dependencies
+- Apple SDK v3.0.23- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3023-jul-11-2023)
+- Android SDK v3.0.22- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3022-jul-11-2023)
+
 # v3.0.17 (Jun 29, 2023)
 
 ## Updated Native SDK Dependencies
