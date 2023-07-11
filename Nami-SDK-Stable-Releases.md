@@ -1,7 +1,8 @@
 # v3.0.18 (Jun 11, 2023)
 
-## New Feature
+## New Features
 - Support for deeplink campaigns
+- Support for Nami window and supporting functions (controlled access)
 
 ## Bugfixes
 - Fixes crashing bug on Android side when `NamiCustomerManager.isLoggedIn` is called too early in the lifecycle
