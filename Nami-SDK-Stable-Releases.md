@@ -8,7 +8,7 @@
 
 ## Internal Improvements via Updated Native SDK Dependencies
 - Apple SDK v3.0.23- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3023-jul-11-2023)
-- Android SDK v3.0.22- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3022-jul-11-2023)
+- Android SDK v3.0.22- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3022-jul-11-2023)
 
 # v3.0.17 (Jun 29, 2023)
 
