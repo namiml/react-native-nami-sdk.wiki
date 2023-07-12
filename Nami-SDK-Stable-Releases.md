@@ -1,7 +1,12 @@
 # v3.0.18 (Jun 11, 2023)
 
+## Breaking Changes
+- Add `url` parameter in second position to `NamiCampaignManager.launch`.
+- Removed callbacks on `NamiCustomerManager.login`, which were Apple-only, in lieu of `NamiCustomerManager.registerAccountStateHandler` which works on all platforms
+
 ## New Features
 - Support for deeplink campaigns
+- Add `NamiPaywallManager.registerSignInHandler` to receive callbacks from a paywall's sign-in control
 - Support for Nami window and supporting functions (controlled access)
 
 ## Bugfixes
