@@ -1,3 +1,14 @@
+# v3.0.19 (Jun 12, 2023)
+
+## Breaking Changes
+- `NamiCampaignManager.launch` action callback now emits in the following order:
+    - action, campaignId, paywallId, campaignLabel, campaignName, campaignType, campaignUrl, segmentId, externalSegmentId, paywallName, deeplinkUrl, skuId, purchaseError, purchases
+    - See example:https://github.com/namiml/react-native-nami-sdk/blob/00390756c8f173d510ca37e705892e04f181a13a/examples/Basic/containers/CampaignScreen.tsx#L101
+
+## Bugfixes
+- Fixes type reference on `NamiPaywallManager.hide`
+- Fixes parameter order on paywall action callback
+
 # v3.0.18 (Jun 11, 2023)
 
 ## Breaking Changes
