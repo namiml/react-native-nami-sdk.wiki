@@ -1,4 +1,4 @@
-# v3.0.19 (Jun 12, 2023)
+# v3.0.19 (Jul 12, 2023)
 
 ## Breaking Changes
 - `NamiCampaignManager.launch` action callback now emits in the following order:
@@ -9,7 +9,7 @@
 - Fixes type reference on `NamiPaywallManager.hide`
 - Fixes parameter order on paywall action callback
 
-# v3.0.18 (Jun 11, 2023)
+# v3.0.18 (Jul 11, 2023)
 
 ## Breaking Changes
 - Add `url` parameter in second position to `NamiCampaignManager.launch`.
