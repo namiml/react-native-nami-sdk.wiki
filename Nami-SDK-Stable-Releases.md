@@ -1,3 +1,18 @@
+# v3.0.20 (Jul 17, 2023)
+
+## Enhancements
+- Android: Improve API interactions on first run
+- Android: Improve focus state handling on Android TV/ Fire TV
+- Android: Modify behavior of paywall restore action to do be better aligned for TV form factor and plan type
+
+## Bugfixes
+- Apple: Fix thread data race which could result in a bad access crash
+- Apple: Fix issue in `NamiPaywallManager.registerBuySkuHandler` where the `NamiSKU` `id` field could be incorrect
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.0.23- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3024-jul-17-2023)
+- Android SDK v3.0.23- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3023-jul-17-2023)
+
 # v3.0.19 (Jul 12, 2023)
 
 ## Breaking Changes
