@@ -10,7 +10,7 @@
 - Apple: Fix issue in `NamiPaywallManager.registerBuySkuHandler` where the `NamiSKU` `id` field could be incorrect
 
 ## Updated Native SDK Dependencies
-- Apple SDK v3.0.23- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3024-jul-17-2023)
+- Apple SDK v3.0.24- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3024-jul-17-2023)
 - Android SDK v3.0.23- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3023-jul-17-2023)
 
 # v3.0.19 (Jul 12, 2023)
