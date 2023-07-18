@@ -1,7 +1,7 @@
 # v3.0.21 (Jul 18, 2023)
 
 ## Enhancements
-- Apple: Add NamiPaywallManager.isHidden for advanced use case where Nami Window is in use.
+- Apple: Add `NamiPaywallManager.isHidden` for advanced use case where Nami Window is in use.
 - Apple: Improve focus handling on tvOS with certain paywall templates
 
 ## Updated Native SDK Dependencies
