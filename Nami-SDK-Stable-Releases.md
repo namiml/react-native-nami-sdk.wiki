@@ -1,8 +1,8 @@
 # v3.0.22 (Jul 19, 2023)
 
 ## Bugfix
-- Android: If a productsGroup key was not passed into PaywallLaunchContext and empty list was incorrectly sent to native layer
-- Apple: Run ``NamiPaywallManager.isHidden` check on main thread as it pertains to a view
+- Android: If a `productsGroup` key was not passed into `PaywallLaunchContext` supplied to `NamiCampaignManager.launch` and empty product group list was incorrectly sent to native layer, resulting in no products shown on supporting paywall templates.
+- Apple: Run `NamiPaywallManager.isHidden` check on main thread as it pertains to a view
 
 ## Chore
 - Amazon/FireTV: Amazon Appstore support now requires pointing to Nami's `Amazon` maven location
