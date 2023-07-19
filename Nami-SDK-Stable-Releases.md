@@ -1,3 +1,15 @@
+# v3.0.21 (Jul 19, 2023)
+
+## Bugfix
+- Android: If a productsGroup key was not passed into PaywallLaunchContext and empty list was incorrectly sent to native layer
+- Apple: Run ``NamiPaywallManager.isHidden` check on main thread as it pertains to a view
+
+## Chore
+- Amazon/FireTV: Amazon Appstore support now requires pointing to Nami's `Amazon` maven location
+
+## Updated Native SDK Dependencies
+- Android SDK v3.0.24- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3024-jul-19-2023)
+
 # v3.0.21 (Jul 18, 2023)
 
 ## Enhancements
