@@ -1,4 +1,4 @@
-# v3.0.21 (Jul 19, 2023)
+# v3.0.22 (Jul 19, 2023)
 
 ## Bugfix
 - Android: If a productsGroup key was not passed into PaywallLaunchContext and empty list was incorrectly sent to native layer
