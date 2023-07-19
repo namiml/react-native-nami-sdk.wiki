@@ -5,7 +5,7 @@
 - Apple: Run `NamiPaywallManager.isHidden` check on main thread as it pertains to a view
 
 ## Chore
-- Amazon/FireTV: Amazon Appstore support now requires pointing to Nami's `Amazon` maven location
+- Amazon/FireTV: Amazon Appstore support is now in a native SDK build flavor published to Nami's Amazon maven location
 
 ## Updated Native SDK Dependencies
 - Android SDK v3.0.24- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3024-jul-19-2023)
