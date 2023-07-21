@@ -1,3 +1,8 @@
+# v3.0.23 (Jul 20, 2023)
+
+## Enhancement
+- Added `NamiPaywallManager.registerRestoreHandler` 
+
 # v3.0.22 (Jul 19, 2023)
 
 ## Bugfix
