@@ -5,12 +5,12 @@
 --  action, campaignId, paywallId, campaignName, campaignType, **campaignLabel**, campaignUrl, paywallName, segmentId, externalSegmentId, deeplinkUrl, skuId, **componentChangeId**, **componentChangeName**, purchaseError, purchases,
 
 ## Enhancements
-- Apple: update native dependency to 3.1.0
+- Apple: update native dependency to 3.1.1
 - Add `TOGGLE_CHANGE`, `PAGE_CHANGE`, `SLIDE_CHANGE` action types
 - NamiSKU: add `promoId` and `promoToken` fields
 
 ## Chore
-- Android: adjust bridge to be ready for Android 3.1.0 with similar functionality
+- Android: adjust bridge to be ready for Android 3.1.x with similar functionality
 - Update TV sample app to use different product flavors or Amazon and Android versions of native SDKs
 - Update sample app to adapt to the above changes
 
