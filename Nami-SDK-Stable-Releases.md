@@ -1,3 +1,19 @@
+# v3.0.24 (Jul 26, 2023)
+
+## Breaking Changes
+- Adjust `actionCallback` order:
+--  action, campaignId, paywallId, campaignName, campaignType, **campaignLabel**, campaignUrl, paywallName, segmentId, externalSegmentId, deeplinkUrl, skuId, **componentChangeId**, **componentChangeName**, purchaseError, purchases,
+
+## Enhancements
+- Apple: update native dependency to 3.1.0
+- Add `TOGGLE_CHANGE`, `PAGE_CHANGE`, `SLIDE_CHANGE` action types
+- NamiSKU: add `promoId` and `promoToken` fields
+
+## Chore
+- Android: adjust bridge to be ready for Android 3.1.0 with similar functionality
+- Update TV sample app to use different product flavors or Amazon and Android versions of native SDKs
+- Update sample app to adapt to the above changes
+
 # v3.0.23 (Jul 20, 2023)
 
 ## Enhancement
