@@ -1,3 +1,12 @@
+# v3.0.26 (Aug 2, 2023)
+
+## Bugfix
+- Apple: Fix sku id reference in paywallActionHandler callbacks on
+- Update subscription removers to be aligned for right usage.
+
+## Maintenance
+- Adjust bridge code to use typescript
+
 # v3.0.25 (Jul 27, 2023)
 
 ## Updated Native SDK Dependencies
