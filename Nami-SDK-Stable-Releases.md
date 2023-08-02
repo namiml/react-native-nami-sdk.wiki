@@ -1,7 +1,7 @@
 # v3.0.26 (Aug 2, 2023)
 
 ## Bugfix
-- Apple: Fix sku id reference in paywallActionHandler callbacks on
+- Apple: Fix sku id reference in paywallActionHandler callback
 - Update subscription removers to be aligned for right usage.
 
 ## Maintenance
