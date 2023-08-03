@@ -1,3 +1,11 @@
+# v3.0.27 (Aug 3, 2023)
+
+## Bugfix
+- Fix typescript error in `NamiEntitlementManager`
+
+## Updated Native SDK Dependencies
+- Android SDK v3.1.1- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v311-aug-3-2023)
+
 # v3.0.26 (Aug 2, 2023)
 
 ## Bugfix
