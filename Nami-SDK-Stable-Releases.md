@@ -1,4 +1,4 @@
-# v3.0.27 (Aug 3, 2023)
+# v3.0.27 (Aug 4, 2023)
 
 ## Bugfix
 - Fix typescript error in `NamiEntitlementManager`
