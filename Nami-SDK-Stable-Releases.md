@@ -1,3 +1,9 @@
+# v3.0.29 (Aug 15, 2023)
+
+## Updated Native SDK Dependencies
+- Android SDK v3.1.3- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v313-aug-23-2023)
+- Apple SDK v3.1.4- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v314-aug-23-2023)
+
 # v3.0.28 (Aug 15, 2023)
 
 ## Updated Native SDK Dependencies
