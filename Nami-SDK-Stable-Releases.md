@@ -1,3 +1,17 @@
+# v3.0.30 (Aug 29, 2023)
+
+## Enhancements
+- For paywall-only customers: added `NamiPaywallManager.buySkuCancel` to trigger notify the Nami SDK when the user has canceled out of the App Store purchase flow. Nami clears any the progress indicators on paywall product buttons when `NamiPaywallManager.buySkuComplete` or `NamiPaywallManager.buySkuCancel` is received.
+- For Nami subscription management customers: `NamiEntitlementManager.clearProvisionalEntitlementGrants` to clear out provisional entitlement grants. Useful for purchase testing scenarios.
+
+## Chore
+- Update how the Android side of the RN SDK pulls in dependencies to facilitate pulling in the Android SDK or Amazon SDK based upon product flavors.
+- Updated `TestNamiTV` sample app to reflect the above difference
+
+## Updated Native SDK Dependencies
+- Android SDK v3.1.5- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v315-aug-29-2023)
+- Apple SDK v3.1.6- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v316-aug-29-2023)
+
 # v3.0.29 (Aug 15, 2023)
 
 ## Updated Native SDK Dependencies
