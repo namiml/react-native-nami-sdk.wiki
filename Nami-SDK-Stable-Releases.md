@@ -8,7 +8,7 @@
 - For Nami subscription management customers: `NamiEntitlementManager.clearProvisionalEntitlementGrants` to clear out provisional entitlement grants. Useful for purchase testing scenarios.
 
 ## Chore
-- Update how the Android side of the RN SDK pulls in dependencies to facilitate pulling in the Android SDK or Amazon SDK based upon product flavors.
+- Update how the Android side of the RN SDK pulls in dependencies to facilitate pulling in the Android SDK or Amazon SDK based upon product flavors. You will need to add a `implementation` line for the Nami SDK to your `app/build.gradle` See this example: 
 - Updated `TestNamiTV` sample app to reflect the above difference
 
 ## Updated Native SDK Dependencies
