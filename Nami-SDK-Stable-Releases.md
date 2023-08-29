@@ -1,5 +1,8 @@
 # v3.0.30 (Aug 29, 2023)
 
+## New Features
+- iOS, tvOS 17 compatibility
+
 ## Enhancements
 - For paywall-only customers: added `NamiPaywallManager.buySkuCancel` to trigger notify the Nami SDK when the user has canceled out of the App Store purchase flow. Nami clears any the progress indicators on paywall product buttons when `NamiPaywallManager.buySkuComplete` or `NamiPaywallManager.buySkuCancel` is received.
 - For Nami subscription management customers: `NamiEntitlementManager.clearProvisionalEntitlementGrants` to clear out provisional entitlement grants. Useful for purchase testing scenarios.
