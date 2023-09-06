@@ -1,3 +1,19 @@
+# v3.0.31 (Sep 6, 2023)
+
+## New Features
+- Add `NamiPaywallManager.registerDeeplinkActionHandler` to receive callbacks and implement desired logic when a paywall button is tied to a deeplink action.
+# v3.0.31 (Sep 6, 2023)
+
+## New Features
+- Add `NamiPaywallManager.registerDeeplinkActionHandler` to receive callbacks and implement desired logic when a paywall button is tied to a deeplink action.
+
+## Enhancements
+- Emit `PURCHASE_PENDING` event during paywall launch lifecycle when the purchase process is initiated 
+
+## Updated Native SDK Dependencies
+- Android SDK v3.1.7- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v317-seg-7-2023)
+- Apple SDK v3.1.7- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v317-sep-6-2023)
+
 # v3.0.30 (Aug 29, 2023)
 
 ## New Features
