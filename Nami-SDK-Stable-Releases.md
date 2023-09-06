@@ -2,10 +2,6 @@
 
 ## New Features
 - Add `NamiPaywallManager.registerDeeplinkActionHandler` to receive callbacks and implement desired logic when a paywall button is tied to a deeplink action.
-# v3.0.31 (Sep 6, 2023)
-
-## New Features
-- Add `NamiPaywallManager.registerDeeplinkActionHandler` to receive callbacks and implement desired logic when a paywall button is tied to a deeplink action.
 
 ## Enhancements
 - Emit `PURCHASE_PENDING` event during paywall launch lifecycle when the purchase process is initiated 
