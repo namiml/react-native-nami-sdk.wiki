@@ -1,3 +1,12 @@
+# v3.0.32 (Sep 12, 2023)
+
+## Bugfixes
+- Android: resolve crash in `NamiPaywallManager.buySkuComplete`
+- Fix missing type definition for `NamiPaywallManager.buySkuCancel`
+
+## Updated Native SDK Dependencies
+- Android SDK v3.1.8- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v318-sep-12-2023)
+
 # v3.0.31 (Sep 6, 2023)
 
 ## New Features
@@ -7,7 +16,7 @@
 - Emit `PURCHASE_PENDING` event during paywall launch lifecycle when the purchase process is initiated 
 
 ## Updated Native SDK Dependencies
-- Android SDK v3.1.7- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v317-seg-7-2023)
+- Android SDK v3.1.7- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v317-sep-7-2023)
 - Apple SDK v3.1.7- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v317-sep-6-2023)
 
 # v3.0.30 (Aug 29, 2023)
