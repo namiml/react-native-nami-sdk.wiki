@@ -4,7 +4,7 @@
 - Resolve text truncation issue on iOS 17/tvOS 17
 
 ## Updated Native SDK Dependencies
-- Apple SDK v3.1.8- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v318-sep-13-2023)
+- Apple SDK v3.1.8- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v318-sep-13-2023)
 
 # v3.0.32 (Sep 12, 2023)
 
