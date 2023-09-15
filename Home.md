@@ -1,4 +1,4 @@
-Here are resources related to the Nami Apple SDK:
+Here are resources related to the Nami React Native SDK:
 
 ## Release Notes
 - [Stable](https://github.com/namiml/react-native-nami-sdk/wiki/Nami-SDK-Stable-Releases)
