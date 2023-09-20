@@ -1,7 +1,7 @@
 # v3.1.10 (Sep 20, 2023)
 
 ## Notable Changes
-- Aligning Nami RN SDK versioning with native Nami SDK dependencies.
+- Closer alignment of Nami RN SDK versioning with native Nami SDK dependencies
 - Android: Remove a proguard rules addition that lead to a crash
 - Android: Bump `targetSdk` and `compileSdk` to 33
 - Apple: Resolve an issue with `NamiCampaignManager.isCampaignAvailable` could return true, even when underlying paywall data was unavailable, resulting in a failed `NamiCampaignManager.launch`
