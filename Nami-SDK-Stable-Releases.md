@@ -1,4 +1,4 @@
-# v3.1.11 (Sep 26, 2023)
+# v3.1.11 (Sep 27, 2023)
 
 This is a stability focused release containing a number of improvements and safe guards to avoid crashes or incorrect state.
 
@@ -9,7 +9,6 @@ This is a stability focused release containing a number of improvements and safe
 ## Updated Native SDK Dependencies
 - Apple SDK v3.1.12- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3112-sep-26-2023)
 - Android SDK v3.1.13- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3113-sep-26-2023)
-
 
 # v3.1.10 (Sep 20, 2023)
 
