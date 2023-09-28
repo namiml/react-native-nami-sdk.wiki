@@ -1,6 +1,6 @@
 # v3.1.12 (Sep 28, 2023)
 
-Apple dependency bump resolves an edge case where a background listener could start listening, and making API requests, even if the SDK isn't in a fully configured state, but has some fully configured artifacts from prior runs of the app install.
+Apple dependency bump resolves an edge case where a background listener could start listening, and making API requests, even if the SDK isn't in a fully configured state, but has some fully configured artifacts in cache from prior runs of the app install.
 
 ## Updated Native SDK Dependencies
 - Apple SDK v3.1.13- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3113-sep-28-2023)
