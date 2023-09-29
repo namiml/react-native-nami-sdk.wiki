@@ -2,8 +2,11 @@
 
 Apple dependency bump resolves an edge case where a background listener could start listening, and making API requests, even if the SDK isn't in a fully configured state, but has some fully configured artifacts in cache from prior runs of the app install.
 
+Android dependency bump resolves an issue on FireTV where Nami's listeners would process a purchase even when not intended, such as when a customer is using Nami paywalls on top of their own subscription/IAP code.
+
 ## Updated Native SDK Dependencies
 - Apple SDK v3.1.13- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3113-sep-28-2023)
+- Android SDK v3.1.14- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3114-sep-28-2023)
 
 # v3.1.11 (Sep 27, 2023)
 
