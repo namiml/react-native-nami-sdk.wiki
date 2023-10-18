@@ -1,3 +1,12 @@
+# v3.1.13 (Oct 18, 2023)
+
+## Enhancement
+- Pass null `promoId` instead of an empty string when not set.
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.1.14- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3114-oct-6-2023)
+- Android SDK v3.1.16- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3116-oct-11-2023)
+
 # v3.1.12 (Sep 28, 2023)
 
 Apple dependency bump resolves an edge case where a background listener could start listening, and making API requests, even if the SDK isn't in a fully configured state, but has some fully configured artifacts in cache from prior runs of the app install.
