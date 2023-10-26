@@ -1,3 +1,11 @@
+# v3.1.14 (Oct 26, 2023)
+
+## Bugfix
+- Resolves issue with eligibility detection when product groups are passed into `NamiCampaignManager.launch`
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.1.15- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3115-oct-23-2023)
+
 # v3.1.13 (Oct 18, 2023)
 
 ## Enhancement
