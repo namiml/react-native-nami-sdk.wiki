@@ -1,3 +1,14 @@
+# v3.1.17 (Nov 1, 2023)
+
+Jumping version forward to 3.1.17 to align with native dependencies.
+
+## Enhancements
+- Simply NamiPurchaseSuccess objects to require fewer features in order to call `NamiPaywallManager.buySkuComplete`
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.1.17- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3117-nov-1-2023)
+- Android SDK v3.1.17- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3117-nov-1-2023)
+
 # v3.1.14 (Oct 26, 2023)
 
 ## Bugfix
