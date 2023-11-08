@@ -1,3 +1,12 @@
+# v3.1.19-beta.1 (Nov 8, 2023)
+
+## Maintainance
+- Add optional `namiCommands` to type definition for `NamiConfiguration`
+
+## Updated Native SDK Dependencies
+- Android SDK v3.1.19-beta.01 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases#v3119-beta01-nov-8-2023)
+- Apple SDK v3.1.19-beta.01 [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases#v3119-beta01-nov-8-2023)
+
 # v3.1.18-beta.1 (Nov 6, 2023)
 
 ## Updated Native SDK Dependencies
