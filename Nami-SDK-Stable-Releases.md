@@ -2,6 +2,9 @@
 
 Update to Apple and Android native dependency.
 
+## Maintainance
+- Add optional `namiCommands` to type definition for `NamiConfiguration`
+
 ## Updated Native SDK Dependencies
 - Apple SDK v3.1.19- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#v3119-nov-10-2023)
 - Android SDK v3.1.19- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3119-nov-10-2023)
