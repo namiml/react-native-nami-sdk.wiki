@@ -1,4 +1,4 @@
-# v3.1.19 (Nov 10, 2023)
+# v3.1.19 (Nov 13, 2023)
 
 Update to Apple and Android native dependency.
 
