@@ -3,7 +3,7 @@
 # Changelog
 
 ## Enhancements
-- Improved support for Ventura paywall template
+- Apple: Improved support for Ventura paywall template
 
 ## Native SDK Dependencies
 - Android SDK v3.1.20 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#v3120-nov-16-2023)
