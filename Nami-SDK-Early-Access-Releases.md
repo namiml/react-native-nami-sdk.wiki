@@ -1,3 +1,15 @@
+# v3.1.21-beta.2 (Nov 21, 2023)
+
+# Changelog
+
+## Enhancements
+- Android: Improved support for Ventura paywall template
+
+## Native SDK Dependencies
+- Android SDK v3.1.21-beta.0 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases#v3121-beta01-nov-19-2023)
+- Apple SDK v3.1.21-beta.01 [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases#v3121-beta01-nov-19-2023)
+
+
 # v3.1.21-beta.1 (Nov 19, 2023)
 
 # Changelog
