@@ -1,6 +1,6 @@
 # Changelog
 
-# v3.1.21-beta.2 (Nov 28, 2023)
+# v3.1.21-beta.3 (Nov 28, 2023)
 
 ## Enhancements
 
@@ -16,7 +16,6 @@
 ## Native SDK Dependencies
 - Android SDK v3.1.21-beta.02 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases#v3121-beta02-nov-28-2023)
 - Apple SDK v3.1.21-beta.02 [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases#v3121-beta02-nov-28-2023)
-
 
 
 # v3.1.21-beta.2 (Nov 21, 2023)
