@@ -1,6 +1,25 @@
-# v3.1.21-beta.2 (Nov 21, 2023)
-
 # Changelog
+
+# v3.1.21-beta.2 (Nov 28, 2023)
+
+## Enhancements
+
+- Support calling `Nami.config` multiple times for runtime reconfiguration 
+
+## Bug Fixes
+
+- Apple: Resolve issue with causing incorrect slides to show on Ventura
+- Android: Fix incorrect styling in Ventura slide list 
+- Android: Fix Ventura checkbox not clickable and legal text not appearing fully
+- Android: Fix Ventura product button fitContent not working
+
+## Native SDK Dependencies
+- Android SDK v3.1.21-beta.02 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases#v3121-beta02-nov-28-2023)
+- Apple SDK v3.1.21-beta.02 [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases#v3121-beta02-nov-28-2023)
+
+
+
+# v3.1.21-beta.2 (Nov 21, 2023)
 
 ## Enhancements
 - Android: Improved support for Ventura paywall template
@@ -11,8 +30,6 @@
 
 
 # v3.1.21-beta.1 (Nov 19, 2023)
-
-# Changelog
 
 ## Enhancements
 - Apple: Improved support for Ventura paywall template
