@@ -1,5 +1,15 @@
 # Changelog
 
+# v3.1.21-beta.5 (Dec 4, 2023)
+
+## Native SDK Dependencies
+- Android SDK v3.1.21-beta.03 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases#v3121-beta03-dec-4-2023)
+
+# v3.1.21-beta.4 (Dec 3, 2023)
+
+## Native SDK Dependencies
+- Apple SDK v3.1.21-beta.03 [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases#v3121-beta03-dec-3-2023)
+
 # v3.1.21-beta.3 (Nov 28, 2023)
 
 ## Enhancements
