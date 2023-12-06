@@ -1,4 +1,4 @@
-# v3.1.21 (Dec 5, 2023)
+# v3.1.21 (Dec 6, 2023)
 
 Update to Apple and Android native dependency.
 
