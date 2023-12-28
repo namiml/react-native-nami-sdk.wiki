@@ -1,5 +1,8 @@
 # v3.1.23 (Dec 28, 2023)
 
+## Enhancement
+- Android: use improved version of `NamiPaywallManager.buySkuCancel` from RN bridge
+
 Update to Apple and Android native dependency.
 
 ## Updated Native SDK Dependencies
