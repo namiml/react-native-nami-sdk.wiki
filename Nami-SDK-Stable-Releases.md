@@ -1,7 +1,7 @@
-# v3.1.33 (Mar 24, 2024)
+# v3.1.34 (Mar 24, 2024)
 
 ## Updated Native SDK Dependencies
-- Apple SDK v3.1.33- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#3133-mar-24-2024)
+- Apple SDK v3.1.34- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#3134-mar-26-2024)
 
 # v3.1.32 (Mar 1, 2024)
 
