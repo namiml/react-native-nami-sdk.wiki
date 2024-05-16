@@ -1,5 +1,16 @@
 # Changelog
 
+# v3.2.0-beta.1 (May 16, 2024)
+
+First release in the 3.2.x series. Major internal improvements to paywall support
+
+## Enhancements
+- Support for `NamiPaywallManager.setProductDetails` for advanced use cases where we don't have a direct connect to store APIs
+
+## Native SDK Dependencies
+- Android SDK v3.2.0-beta.01 [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Early-Access-Releases)
+- Apple SDK v3.2.0-beta.01 [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Early-Access-Releases)
+
 # v3.1.21-beta.5 (Dec 4, 2023)
 
 ## Native SDK Dependencies
