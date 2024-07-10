@@ -2,7 +2,7 @@
 
 ## Enhancements
 - Update `Nami.configure` to promise-based instead of callback
-- The optional `NamiPaywallActionHandler` from `NamiCampaignManager.launch` not returns a single `NamiPaywallEvent` instead of a long list of individual values
+- The optional `NamiPaywallActionHandler` from `NamiCampaignManager.launch` now returns a single `NamiPaywallEvent` instead of a long list of individual values
 - Added `NamiPaywallManager.setAppSuppliedVideoDetails` (advanced use case)
 - Added `customObject` to `PaywallLaunchContext` definition (advanced use case)
 
