@@ -1,3 +1,16 @@
+# v3.2.0 (Jul 10, 2024)
+
+## Enhancements
+- Update `Nami.configure` to promise-based instead of callback
+- The optional `NamiPaywallActionHandler` from `NamiCampaignManager.launch` not returns a single `NamiPaywallEvent` instead of a long list of individual values
+- Added `NamiPaywallManager.setAppSuppliedVideoDetails` (advanced use case)
+- Added `customObject` to `PaywallLaunchContext` definition (advanced use case)
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.2.0- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#320-jun-5-2024)
+- Android SDK v3.2.0- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#320-jun-5-2024)
+
+
 # v3.1.34 (Mar 24, 2024)
 
 ## Updated Native SDK Dependencies
