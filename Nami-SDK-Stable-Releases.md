@@ -1,3 +1,18 @@
+# v3.2.1 (Jul 24, 2024)
+
+## Breaking Changes
+
+- Android: Bumped Android compile sdk to 34
+- Android: Bumped Kotlin dependency to 1.8.20
+
+## Enhancements
+- Add additional `NamiPaywallEvent` collapse drawer and video events
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.2.1- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#321-jul-24-2024)
+- Android SDK v3.2.1- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#321-jul-24-2024)
+
+
 # v3.2.0 (Jul 10, 2024)
 
 ## Enhancements
@@ -9,7 +24,6 @@
 ## Updated Native SDK Dependencies
 - Apple SDK v3.2.0- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#320-jun-5-2024)
 - Android SDK v3.2.0- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#320-jun-5-2024)
-
 
 # v3.1.34 (Mar 24, 2024)
 
