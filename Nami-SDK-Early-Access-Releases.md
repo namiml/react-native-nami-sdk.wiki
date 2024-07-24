@@ -1,5 +1,18 @@
 # Changelog
 
+# v3.2.1-beta.2 (Jul 24, 2024)
+
+## Breaking Changes
+
+- Android: Bumped Android compile sdk to 34
+- Android: Bumped Kotlin dependency to 1.8.20
+## Enhancements
+- Add additional `NamiPaywallEvent` collapse drawer and video events
+
+## Updated Native SDK Dependencies
+- Apple SDK v3.2.1- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#321-jul-24-2024)
+- Android SDK v3.2.1- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#321-jul-24-2024)
+
 # v3.2.0-beta.1 (May 16, 2024)
 
 First release in the 3.2.x series. Major internal improvements to paywall support
