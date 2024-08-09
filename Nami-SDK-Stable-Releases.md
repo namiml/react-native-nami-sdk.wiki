@@ -1,3 +1,7 @@
+# v3.2.2-2 (Aug 8, 2024)
+
+Fix issue with passing `PaywallLaunchContext` `customObject` from RN bridge to Android native layer.
+
 # v3.2.2 (Aug 8, 2024)
 
 ## Updated Native SDK Dependencies
