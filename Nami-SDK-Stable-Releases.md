@@ -1,3 +1,18 @@
+# v3.2.2-5 (Aug 24, 2024)
+
+## Updated Native SDK Dependencies
+- Android SDK v3.2.2.2
+
+# v3.2.2-4 (Aug 21, 2024)
+
+# Bugfix
+- resolve issue preventing `NamiSKU` being sent in `NamiPaywallEvent`
+
+# v3.2.2-3 (Aug 14, 2024)
+
+## Updated Native SDK Dependencies
+- Android SDK v3.2.2.1
+
 # v3.2.2-2 (Aug 8, 2024)
 
 Fix issue with passing `PaywallLaunchContext` `customObject` from RN bridge to Android native layer.
