@@ -2,7 +2,7 @@
 
 ## Maintenance
 - Bump `targetSdkVersion` to `34` for bridge and sample apps
-- 
+
 ## Updated Native SDK Dependencies
 
 - Android SDK v3.2.3.1- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3231-aug-30-2024)
