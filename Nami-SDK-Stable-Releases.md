@@ -1,5 +1,8 @@
 # v3.2.4 (Sep 26, 2024)
 
+## Bugfixes
+- Amazon FireTV: Honor `allowOffers` flag in `NamiPaywallManager.setProductsDetails`
+
 ## Updated Native SDK Dependencies
 
 - Apple SDK v3.2.4- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#324-sep-26-2024)
