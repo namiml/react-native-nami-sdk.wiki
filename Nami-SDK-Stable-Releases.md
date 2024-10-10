@@ -1,3 +1,9 @@
+# v3.2.6 (Oct 10, 2024)
+
+## Updated Native SDK Dependencies
+
+- Android SDK v3.2.6- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#326-oct-10-2024)
+
 # v3.2.5 (Oct 9, 2024)
 
 ## Updated Native SDK Dependencies
