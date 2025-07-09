@@ -1,3 +1,25 @@
+# v3.3.0 (Jul 9, 2025)
+
+## Updated Native SDK Dependencies
+
+## New Features
+- Support for Nami Flow experiences
+- Support for the React Native New Architecture
+
+## Breaking Changes
+
+- `Nami.configure` configuration object now accepts a single `appPlatformID` instead of the old way which broke out a separate `appPlatformID-apple` and `appPlatformID-android` 
+- Android minimum versions update: Target & Compile SDK 35, Kotlin 1.9.20, Gradle 8.6.21, Core Library Desugaring 2.0.4
+
+## Enhancements
+- Modernize sample app projects
+
+## Updates Native Dependencies
+
+- Apple SDK v3.3.0.1- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#3301-jul-9-2025)
+- Android SDK v3.3.0- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#330-jul-9-2025)
+
+
 # v3.2.11 (May 23, 2025)
 
 ## Updated Native SDK Dependencies
