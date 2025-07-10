@@ -1,6 +1,11 @@
-# v3.3.0 (Jul 9, 2025)
+# v3.3.0-1 (Jul 10, 2025)
 
-## Updated Native SDK Dependencies
+## Updates Native Dependencies
+
+- Apple SDK v3.3.0.2- [Release Notes](https://github.com/namiml/nami-apple/wiki/Nami-SDK-Stable-Releases#3302-jul-10-2025)
+- Android SDK v3.3.0.1- [Release Notes](https://github.com/namiml/nami-android/wiki/Nami-SDK-Stable-Releases#3301-jul-10-2025)
+
+# v3.3.0 (Jul 9, 2025)
 
 ## New Features
 - Support for Nami Flow experiences
